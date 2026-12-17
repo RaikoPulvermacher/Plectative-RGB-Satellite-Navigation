@@ -3,7 +3,7 @@
 
 **Forschungskonzept / Research concept:** Destiny Rai-Ko Pulvermacher · [ORCID 0009-0003-9431-1001](https://orcid.org/0009-0003-9431-1001)  
 **Entstehung / Origin:** 17. Dezember 2026  
-**Status:** Zwei experimentelle, synthetische Python-Prototypen; keine bestätigte alternative Raumtheorie, kein einsatzfähiges GNSS. / Two experimental synthetic Python prototypes; not validated alternative physics or an operational GNSS.  
+**Status:** Experimentelle synthetische Python-Prototypen und dokumentierte Folgeversuche; keine bestätigte alternative Raumtheorie, kein einsatzfähiges GNSS. / Experimental synthetic Python prototypes and documented follow-up trials; not validated alternative physics or an operational GNSS.  
 **Lizenz / Licence:** [Pulvermacher Open Research License (PORL) v1.0](LICENSE) · DOI [10.5281/zenodo.18757232](https://doi.org/10.5281/zenodo.18757232).
 
 Die Forschungsfrage ist, ob ein Empfänger aus unabhängigen lokalen Aufzeichnungen, Doppelmarkern, Frequenz- und Spektralinformationen sowie plektativen RGB-Quellenbeziehungen Navigationsinformation erschließen kann, ohne eine globale Uhr oder eine geometrische Weltbeschreibung im Auswertungskern vorauszusetzen. Der Empfänger ist in Version 0.2.0 für die eigene Darstellung immer der lokale Nullpunkt (0,0,0).
@@ -22,7 +22,7 @@ The research question is whether a receiver can derive navigation information fr
 - [Deutsch – Plektative RGB-Satellitennavigation (PDF)](papers/Plektative_RGB_Satellitennavigation_Working_Paper_DE.pdf)
 - [English – Plectative RGB Satellite Navigation (PDF)](papers/Plectative_RGB_Satellite_Navigation_Working_Paper_EN.pdf)
 
-Beide Manuskripte dokumentieren die zwei Versuche einschließlich negativer Ergebnisse und Grenzen. Nicht begutachtet, keine eigene DOI. / Both manuscripts document the two experiments including negative results and limitations. No peer review; no DOI for this manuscript.
+Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einschließlich negativer Ergebnisse und Grenzen. Neuere Folgeversuche stehen separat im Entwicklungsarchiv. Nicht begutachtet, keine eigene DOI. / Both manuscripts document the original v0.1.0–v0.2.0 experiments including negative results and limitations. Later follow-up trials are archived separately. No peer review; no DOI for this manuscript.
 
 ## Experimente / Experiments
 
@@ -54,6 +54,18 @@ Beide Manuskripte dokumentieren die zwei Versuche einschließlich negativer Erge
 
 [Aggregierte Ergebnisse / aggregate results](experiments/v0.2.0/results/Ergebnisse.json) · [Vollständige lokale Marker-Rohdaten / full local marker records](experiments/v0.2.0/results/Lokale_Marker_Rohdaten.jsonl.gz)
 
+## Entwicklungsarchiv / Development archive · 17.12.2026
+
+Die Folgeversuche sind reproduzierbare Entwicklungsstände, keine neuen formalen Releases. / Follow-up trials are reproducible development snapshots, not new formal releases.
+
+| Folgeversuch / Follow-up | Ergebnis / Result |
+|---|---|
+| [Virtuelle Straßenfahrt / Virtual road trial](experiments/road-trial-2026-12-17/README.md) | 5,22 km reale Kartenroute, drei synthetische Durchläufe zu je 41 Fenstern; v0.2 keine eindeutige Ortung, v0.1 mit zusätzlichem Referenzatlas nur eingeschränkt. / Real mapped route, synthetic signals, restricted localization with extra reference atlas. |
+| [Empfängerzentrierter Umweltfluss / Receiver-centred environmental flow](experiments/receiver-flow-2026-12-17/README.md) | 540 Versuche, 16.740 lokale Ereignisse; Empfänger konstant (0,0,0), symbolischer Umweltfluss. Zusatztest mit hypothetischen Referenzsendern; keine tatsächliche GPS-Ortung. / 540 trials, 16,740 local events; fixed receiver origin, symbolic environmental flow. Extra test with hypothetical reference transmitters; no actual GPS positioning. |
+| [Nächster Versuch: kontinuierlicher Signalstrom / Next experiment: continuous signal stream](research/Naechster_Versuch_Kontinuierlicher_Signalstrom.md) | Forschungsplan, noch nicht implementiert oder getestet. / Research plan, not implemented or tested yet. |
+
+Die Korrekturen der Urheberin zur Beobachterperspektive, zur kontinuierlichen Signalrezeption und zur plektativen Architektur sind Teil der [Entstehungsgeschichte](research/Entstehungsgeschichte_2026-12-17.md). Both negative and inconclusive outcomes are retained.
+
 ## Reproduzieren / Reproduce
 
 Python 3.10+; Standardbibliothek / standard library only. Die optionale Grafik benötigt matplotlib. / The optional figure requires matplotlib.
@@ -74,4 +86,4 @@ python Plektativ_RGB_Lokaler_Nullpunkt.py
 
 **Grenzen / Limits:** v0.1.0 verwendet vereinfachte Geometrie und Doppler zur Erzeugung synthetischer Daten; v0.2.0 verwendet vorgegebene Symbolmuster und prüft das Protokoll, nicht elektromagnetische Physik. Weder eine unabhängige physikalische Vorhersage noch eine tatsächliche absolute Positions-, Höhen- oder Geschwindigkeitsbestimmung oder Nanometergenauigkeit wurde nachgewiesen. / v0.1.0 uses simplified geometry and Doppler to generate synthetic data; v0.2.0 uses predefined symbolic patterns and tests the protocol rather than electromagnetism. Neither version establishes independent physical predictions, actual absolute localization, altitude or speed estimation, or nanometre accuracy.
 
-Die Forschungsidee stammt von Destiny Rai-Ko Pulvermacher. KI-Unterstützung bei Formalisierung, Implementierung, Literaturvergleich, Testausführung und Manuskript wird dokumentiert. Die beiden Versuchsstände bleiben unverändert archiviert. / Research concept by Destiny Rai-Ko Pulvermacher; AI assistance in formalization, implementation, literature comparison, testing and manuscript preparation is documented. Both tested versions are preserved.
+Die Forschungsidee stammt von Destiny Rai-Ko Pulvermacher. KI-Unterstützung bei Formalisierung, Implementierung, Literaturvergleich, Testausführung und Manuskript wird dokumentiert. Die ursprünglichen Versuchsstände und die neuen Folgeversuche bleiben getrennt archiviert. / Research concept by Destiny Rai-Ko Pulvermacher; AI assistance in formalization, implementation, literature comparison, testing and manuscript preparation is documented. The original tested versions and follow-up trials are archived separately.

@@ -1,0 +1,1714 @@
+[
+  {
+    "event": 0,
+    "flow_A": [
+      "vorne_fern",
+      "vorne_mittel"
+    ],
+    "flow_B": [
+      "hinten_fern",
+      "hinten_mittel"
+    ],
+    "identical_marker_stream": true,
+    "inference_A": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "inference_B": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "markers": [
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W0",
+        "event": "cec068940a4c6759bf134667",
+        "previous": null,
+        "tx_local": 786464758,
+        "rx_local": 614700646,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "low",
+        "rotation": 0,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W0",
+        "event": "89da4f6cec562a2cf1760190",
+        "previous": "cec068940a4c6759bf134667",
+        "tx_local": 786464770,
+        "rx_local": 614700656,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W0",
+        "event": "9658d114c80a189ff7eb0fd3",
+        "previous": null,
+        "tx_local": 291348750,
+        "rx_local": 614700661,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "low",
+        "rotation": 0,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W0",
+        "event": "c741ff7dea850fdb1897a4be",
+        "previous": "9658d114c80a189ff7eb0fd3",
+        "tx_local": 291348762,
+        "rx_local": 614700671,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "normal",
+        "rotation": 0,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W0",
+        "event": "3d0d8aca8191d73bb683163d",
+        "previous": null,
+        "tx_local": 713250679,
+        "rx_local": 614700679,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "low",
+        "rotation": 1,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W0",
+        "event": "079d8f1ed71c40603d31df33",
+        "previous": "3d0d8aca8191d73bb683163d",
+        "tx_local": 713250691,
+        "rx_local": 614700689,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "normal",
+        "rotation": 2,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      }
+    ]
+  },
+  {
+    "event": 1,
+    "flow_A": [
+      "vorne_mittel",
+      "vorne_nah"
+    ],
+    "flow_B": [
+      "hinten_mittel",
+      "hinten_nah"
+    ],
+    "identical_marker_stream": true,
+    "inference_A": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "inference_B": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "markers": [
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W1",
+        "event": "8b3ce57cedd7b79aada3160f",
+        "previous": null,
+        "tx_local": 786464780,
+        "rx_local": 614700693,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 2,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W1",
+        "event": "b05d863fa3fcf79913bcb005",
+        "previous": "8b3ce57cedd7b79aada3160f",
+        "tx_local": 786464792,
+        "rx_local": 614700703,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "high",
+        "rotation": 1,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W1",
+        "event": "1ff4295c0105fafb6b1031f4",
+        "previous": null,
+        "tx_local": 291348766,
+        "rx_local": 614700707,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W1",
+        "event": "b6e3481ea1a06434313dcb2c",
+        "previous": "1ff4295c0105fafb6b1031f4",
+        "tx_local": 291348778,
+        "rx_local": 614700717,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "high",
+        "rotation": 1,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W1",
+        "event": "c495176204226ed79a34d871",
+        "previous": null,
+        "tx_local": 713250698,
+        "rx_local": 614700728,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 0,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W1",
+        "event": "b56341bcdcb0d6eb58782065",
+        "previous": "c495176204226ed79a34d871",
+        "tx_local": 713250710,
+        "rx_local": 614700738,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      }
+    ]
+  },
+  {
+    "event": 2,
+    "flow_A": [
+      "vorne_nah",
+      "passiert"
+    ],
+    "flow_B": [
+      "hinten_nah",
+      "passiert"
+    ],
+    "identical_marker_stream": true,
+    "inference_A": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "gleich",
+          "conflicting_features": true
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "inference_B": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "gleich",
+          "conflicting_features": true
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "markers": [
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W2",
+        "event": "847384c32ff857f9b828851c",
+        "previous": null,
+        "tx_local": 786464796,
+        "rx_local": 614700742,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 0,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W2",
+        "event": "fd6d065c897f20eb5e18f7e3",
+        "previous": "847384c32ff857f9b828851c",
+        "tx_local": 786464808,
+        "rx_local": 614700752,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "high",
+        "rotation": 0,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W2",
+        "event": "a96eba1eb5aeace0670e9185",
+        "previous": null,
+        "tx_local": 291348782,
+        "rx_local": 614700760,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W2",
+        "event": "7a3badd441ca6c05f157b9d0",
+        "previous": "a96eba1eb5aeace0670e9185",
+        "tx_local": 291348794,
+        "rx_local": 614700770,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W2",
+        "event": "be98145b831700cfc938ef5a",
+        "previous": null,
+        "tx_local": 713250718,
+        "rx_local": 614700779,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 0,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W2",
+        "event": "565e29f881baf5bbdca23dab",
+        "previous": "be98145b831700cfc938ef5a",
+        "tx_local": 713250730,
+        "rx_local": 614700789,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "high",
+        "rotation": 0,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      }
+    ]
+  },
+  {
+    "event": 3,
+    "flow_A": [
+      "passiert",
+      "hinten_nah"
+    ],
+    "flow_B": [
+      "passiert",
+      "vorne_nah"
+    ],
+    "identical_marker_stream": true,
+    "inference_A": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "gleich",
+          "conflicting_features": true
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "inference_B": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "gleich",
+          "conflicting_features": true
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "gleich",
+          "conflicting_features": true
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 0,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "markers": [
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W3",
+        "event": "d4b3a2109019fe9daeb1bd17",
+        "previous": null,
+        "tx_local": 786464816,
+        "rx_local": 614700799,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 0,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W3",
+        "event": "7c782bfcb1da2ec351cbce4c",
+        "previous": "d4b3a2109019fe9daeb1bd17",
+        "tx_local": 786464828,
+        "rx_local": 614700813,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W3",
+        "event": "26b8de544fe9739a3e7477cc",
+        "previous": null,
+        "tx_local": 291348805,
+        "rx_local": 614700819,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 1,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W3",
+        "event": "1e448cafbe252738722ab5e1",
+        "previous": "26b8de544fe9739a3e7477cc",
+        "tx_local": 291348817,
+        "rx_local": 614700833,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W3",
+        "event": "ef41ba699e02efd4bb6d85bc",
+        "previous": null,
+        "tx_local": 713250735,
+        "rx_local": 614700836,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 1,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W3",
+        "event": "2d9689da26cf59a0a44d3dd9",
+        "previous": "ef41ba699e02efd4bb6d85bc",
+        "tx_local": 713250747,
+        "rx_local": 614700850,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "high",
+        "rotation": 1,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      }
+    ]
+  },
+  {
+    "event": 4,
+    "flow_A": [
+      "hinten_nah",
+      "hinten_mittel"
+    ],
+    "flow_B": [
+      "vorne_nah",
+      "vorne_mittel"
+    ],
+    "identical_marker_stream": true,
+    "inference_A": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [
+        "a",
+        "b",
+        "c"
+      ],
+      "passage_terms_BGR": [
+        1,
+        1,
+        1
+      ],
+      "goal_candidate_event": true,
+      "goal_confirmed_sources": 3,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "inference_B": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [
+        "a",
+        "b",
+        "c"
+      ],
+      "passage_terms_BGR": [
+        1,
+        1,
+        1
+      ],
+      "goal_candidate_event": true,
+      "goal_confirmed_sources": 3,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "markers": [
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W4",
+        "event": "a7e70e2685807936bb3cd742",
+        "previous": null,
+        "tx_local": 786464833,
+        "rx_local": 614700857,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W4",
+        "event": "ee19d3dbc3b33b145e1efee8",
+        "previous": "a7e70e2685807936bb3cd742",
+        "tx_local": 786464845,
+        "rx_local": 614700871,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "normal",
+        "rotation": 0,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W4",
+        "event": "6825f4473d1070859ffa1dea",
+        "previous": null,
+        "tx_local": 291348825,
+        "rx_local": 614700876,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W4",
+        "event": "5cab9ef2e8ffe8b6c654fa08",
+        "previous": "6825f4473d1070859ffa1dea",
+        "tx_local": 291348837,
+        "rx_local": 614700890,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W4",
+        "event": "901d7aebe0a270830a555bd6",
+        "previous": null,
+        "tx_local": 713250755,
+        "rx_local": 614700895,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "high",
+        "rotation": 2,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W4",
+        "event": "d2b7bef1112c6342086a4880",
+        "previous": "901d7aebe0a270830a555bd6",
+        "tx_local": 713250767,
+        "rx_local": 614700909,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "normal",
+        "rotation": 0,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      }
+    ]
+  },
+  {
+    "event": 5,
+    "flow_A": [
+      "hinten_mittel",
+      "hinten_fern"
+    ],
+    "flow_B": [
+      "vorne_mittel",
+      "vorne_fern"
+    ],
+    "identical_marker_stream": true,
+    "inference_A": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 3,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "inference_B": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "a": {
+          "rgb": "R",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "b": {
+          "rgb": "G",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        },
+        "c": {
+          "rgb": "B",
+          "relation": "entfernt",
+          "marker": "entfernt",
+          "frequency": "entfernt",
+          "spectral": "entfernt",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "gleich": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            1,
+            1,
+            1
+          ],
+          "color": "RGB"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "passage_candidates": [],
+      "passage_terms_BGR": [
+        0,
+        0,
+        0
+      ],
+      "goal_candidate_event": false,
+      "goal_confirmed_sources": 3,
+      "absolute_position": "nicht_aus_markern_bestimmbar",
+      "speed": "nicht_aus_markern_bestimmbar",
+      "heading": "nicht_aus_markern_bestimmbar"
+    },
+    "markers": [
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W5",
+        "event": "b8c283c4622069c69f630865",
+        "previous": null,
+        "tx_local": 786464854,
+        "rx_local": 614700918,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 2,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "a",
+        "rgb": "R",
+        "local_window": "W5",
+        "event": "5a538b59c0e7f60a5c523bb3",
+        "previous": "b8c283c4622069c69f630865",
+        "tx_local": 786464866,
+        "rx_local": 614700932,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "low",
+        "rotation": 1,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W5",
+        "event": "f92ccc3697519ceb26f3aefa",
+        "previous": null,
+        "tx_local": 291348844,
+        "rx_local": 614700936,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "b",
+        "rgb": "G",
+        "local_window": "W5",
+        "event": "506ebb10ce851260913f7d56",
+        "previous": "f92ccc3697519ceb26f3aefa",
+        "tx_local": 291348856,
+        "rx_local": 614700950,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "low",
+        "rotation": 2,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W5",
+        "event": "e1d68033e4676f38fedec75a",
+        "previous": null,
+        "tx_local": 713250770,
+        "rx_local": 614700959,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "c",
+        "rgb": "B",
+        "local_window": "W5",
+        "event": "1a9aedd2462705e1b3eeb49f",
+        "previous": "e1d68033e4676f38fedec75a",
+        "tx_local": 713250782,
+        "rx_local": 614700973,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "low",
+        "spectral_power_band": "low",
+        "rotation": 0,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      }
+    ]
+  }
+]
