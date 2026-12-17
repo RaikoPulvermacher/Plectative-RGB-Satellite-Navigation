@@ -1,8 +1,8 @@
-# v0.5.0 (geplant) – Nächster Entwicklungsschritt: kontinuierlicher plektativer Signalstrom
+# Historischer Entwicklungsplan zu v0.5.0 – kontinuierlicher plektativer Signalstrom
 
 **Forschungskonzept:** Destiny Rai-Ko Pulvermacher · 17.12.2026 · [PORL v1.0](../LICENSE)
 
-**Status: Forschungsplan – noch nicht implementiert oder getestet.** Dieses Dokument hält den aktuellen Forschungsdialog fest, nicht ein erfolgreiches Experiment.
+**Historischer Plan:** Dieses Dokument hält die ursprüngliche Planung fest. Der erste symbolische Markerstream-Prototyp ist inzwischen als [v0.5.0](../experiments/v0.5.0/README.md) dokumentiert; eine physikalische kontinuierliche Funkwellensimulation ist weiterhin offen.
 
 ## Korrekturen aus dem Forschungsdialog
 
@@ -22,4 +22,4 @@
 
 ## English summary
 
-The next proposed experiment concerns a streaming, receiver-centred plectative RGB event architecture with continuous source tracking, a receiver-local origin, and no global receiver clock. The previous window-based generators and conventional interval/voting logic are acknowledged as limitations. Any physical signal assumptions, added spatial references and comparison controls must be explicit. This is a research plan, not an implemented or validated system.
+The next proposed experiment concerns a streaming, receiver-centred plectative RGB event architecture with continuous source tracking, a receiver-local origin, and no global receiver clock. The previous window-based generators and conventional interval/voting logic are acknowledged as limitations. Any physical signal assumptions, added spatial references and comparison controls must be explicit. This is the historical research plan. The first symbolic streaming prototype is now documented separately in v0.5.0; a physical continuous RF model remains unimplemented.
