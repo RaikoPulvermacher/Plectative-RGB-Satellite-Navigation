@@ -26,6 +26,8 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 
 ## Experimente / Experiments
 
+**Chronologie / Chronology:** v0.1.0 → v0.2.0 → v0.3.0 → v0.4.0 → v0.5.0 (geplant / planned). Die Working Papers beziehen sich unverändert auf v0.2.0. / The working papers continue to document v0.2.0.
+
 | Version | Versuchsaufbau / Design | Dokumentation / Documentation |
 |---|---|---|
 | v0.1.0 | Physikalisch motivierte geometrische Testwelt, Auswertung ohne globale Uhr/Koordinaten; Vergleich mit anonymen Referenzorten. / Geometric synthetic test world; inference without global clock or coordinates; evaluation using anonymous reference sites. | [Bericht und Startanleitung / report and instructions](experiments/v0.1.0/README.md) |
@@ -56,13 +58,13 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 
 ## Entwicklungsarchiv / Development archive · 17.12.2026
 
-Die Folgeversuche sind reproduzierbare Entwicklungsstände, keine neuen formalen Releases. / Follow-up trials are reproducible development snapshots, not new formal releases.
+**Aktueller getesteter Entwicklungsstand / Latest tested development snapshot: v0.4.0.** Die Nummern kennzeichnen die zeitliche Reihenfolge der Forschungsprototypen, keine formalen Software-Releases. / Version numbers identify chronological research snapshots, not formal software releases.
 
-| Folgeversuch / Follow-up | Ergebnis / Result |
-|---|---|
-| [Virtuelle Straßenfahrt / Virtual road trial](experiments/road-trial-2026-12-17/README.md) | 5,22 km reale Kartenroute, drei synthetische Durchläufe zu je 41 Fenstern; v0.2 keine eindeutige Ortung, v0.1 mit zusätzlichem Referenzatlas nur eingeschränkt. / Real mapped route, synthetic signals, restricted localization with extra reference atlas. |
-| [Empfängerzentrierter Umweltfluss / Receiver-centred environmental flow](experiments/receiver-flow-2026-12-17/README.md) | 540 Versuche, 16.740 lokale Ereignisse; Empfänger konstant (0,0,0), symbolischer Umweltfluss. Zusatztest mit hypothetischen Referenzsendern; keine tatsächliche GPS-Ortung. / 540 trials, 16,740 local events; fixed receiver origin, symbolic environmental flow. Extra test with hypothetical reference transmitters; no actual GPS positioning. |
-| [Nächster Versuch: kontinuierlicher Signalstrom / Next experiment: continuous signal stream](research/Naechster_Versuch_Kontinuierlicher_Signalstrom.md) | Forschungsplan, noch nicht implementiert oder getestet. / Research plan, not implemented or tested yet. |
+| Version | Folgeversuch / Follow-up | Ergebnis / Result |
+|---|---|---|
+| v0.3.0 | [Virtuelle Straßenfahrt / Virtual road trial](experiments/v0.3.0/README.md) | 5,22 km reale Kartenroute, drei synthetische Durchläufe zu je 41 Fenstern; v0.2 keine eindeutige Ortung, v0.1 mit zusätzlichem Referenzatlas nur eingeschränkt. / Real mapped route, synthetic signals, restricted localization with extra reference atlas. |
+| v0.4.0 | [Empfängerzentrierter Umweltfluss / Receiver-centred environmental flow](experiments/v0.4.0/README.md) | 540 Versuche, 16.740 lokale Ereignisse; Empfänger konstant (0,0,0), symbolischer Umweltfluss. Zusatztest mit hypothetischen Referenzsendern; keine tatsächliche GPS-Ortung. / 540 trials, 16,740 local events; fixed receiver origin, symbolic environmental flow. Extra test with hypothetical reference transmitters; no actual GPS positioning. |
+| v0.5.0 (geplant / planned) | [Nächster Versuch: kontinuierlicher Signalstrom / Next experiment: continuous signal stream](experiments/v0.5.0/README.md) | Forschungsplan, noch nicht implementiert oder getestet. / Research plan, not implemented or tested yet. |
 
 Die Korrekturen der Urheberin zur Beobachterperspektive, zur kontinuierlichen Signalrezeption und zur plektativen Architektur sind Teil der [Entstehungsgeschichte](research/Entstehungsgeschichte_2026-12-17.md). Both negative and inconclusive outcomes are retained.
 

@@ -1,4 +1,4 @@
-# Nächster Entwicklungsschritt: kontinuierlicher plektativer Signalstrom
+# v0.5.0 (geplant) – Nächster Entwicklungsschritt: kontinuierlicher plektativer Signalstrom
 
 **Forschungskonzept:** Destiny Rai-Ko Pulvermacher · 17.12.2026 · [PORL v1.0](../LICENSE)
 
