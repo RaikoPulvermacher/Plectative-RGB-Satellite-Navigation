@@ -26,7 +26,7 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 
 ## Experimente / Experiments
 
-**Chronologie / Chronology:** v0.1.0 → v0.2.0 → v0.3.0 → v0.4.0 → v0.5.0 → v0.6.0. Die Working Papers beziehen sich unverändert auf v0.2.0. / The working papers continue to document v0.2.0.
+**Chronologie / Chronology:** v0.1.0 → v0.2.0 → v0.3.0 → v0.4.0 → v0.5.0 → v0.6.0 → v0.7.0. Die Working Papers beziehen sich unverändert auf v0.2.0. / The working papers continue to document v0.2.0.
 
 | Version | Versuchsaufbau / Design | Dokumentation / Documentation |
 |---|---|---|
@@ -56,9 +56,9 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 
 [Aggregierte Ergebnisse / aggregate results](experiments/v0.2.0/results/Ergebnisse.json) · [Vollständige lokale Marker-Rohdaten / full local marker records](experiments/v0.2.0/results/Lokale_Marker_Rohdaten.jsonl.gz)
 
-## Entwicklungsarchiv / Development archive · 17.12.2026
+## Entwicklungsarchiv / Development archive · 17.–18.12.2026
 
-**Aktueller getesteter Entwicklungsstand / Latest tested development snapshot: v0.6.0.** Die Nummern kennzeichnen die zeitliche Reihenfolge der Forschungsprototypen, keine formalen Software-Releases. / Version numbers identify chronological research snapshots, not formal software releases.
+**Aktueller getesteter Entwicklungsstand / Latest tested development snapshot: v0.7.0.** Die Nummern kennzeichnen die zeitliche Reihenfolge der Forschungsprototypen, keine formalen Software-Releases. / Version numbers identify chronological research snapshots, not formal software releases.
 
 | Version | Folgeversuch / Follow-up | Ergebnis / Result |
 |---|---|---|
@@ -66,6 +66,8 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 | v0.4.0 | [Empfängerzentrierter Umweltfluss / Receiver-centred environmental flow](experiments/v0.4.0/README.md) | 540 Versuche, 16.740 lokale Ereignisse; Empfänger konstant (0,0,0), symbolischer Umweltfluss. Zusatztest mit hypothetischen Referenzsendern; keine tatsächliche GPS-Ortung. / 540 trials, 16,740 local events; fixed receiver origin, symbolic environmental flow. Extra test with hypothetical reference transmitters; no actual GPS positioning. |
 | v0.5.0 | [TdR-Fibonacci, Prim-Bündelung und plektativer Markerstream](experiments/v0.5.0/README.md) | 180 gepaarte Kanal-Durchläufe, 900 Methodenbewertungen; asynchroner Markerstream mit additiver Quellenfusion. Kein Vorteil der Prim-Bündelung bei gleicher Information nachgewiesen; keine reale Funkmessung. / 180 paired channel runs, 900 method evaluations; additive source provenance in an event stream, no exclusive benefit of prime grouping established. |
 | v0.6.0 | [Straßenfahrt mit TdR-Fibonacci-Kodierung, Prim-Bündelung und plektativem Markerstream](experiments/v0.6.0/README.md) | Drei virtuelle Fahrten und Halt-Kontrolle auf der ursprünglichen 5,22-km-Kartenroute; fortlaufende synthetische Marker; keine zuverlässige Positionsbestimmung, physikalische Dichteabbildung weiterhin offen. / Three virtual drives and stationary control on the original mapped road; streaming synthetic markers; no reliable positioning. |
+
+| v0.7.0 | [Uhrenvergleich, Doppler und hypothetische TdR-Dichtefolge](experiments/v0.7.0/README.md) | 6.559 Marker, 6.523/6.523 richtige relative Entfernungsrelationen in synthetischen Szenarien; absolute Position und Fahrzeuggeschwindigkeit nicht bestimmt. Dichtekanal künstlich kalibriert; Mehrdeutigkeitskontrollen dokumentiert. / Local clock comparison; no absolute localization or vehicle speed established. |
 
 Die Korrekturen der Urheberin zur Beobachterperspektive, zur kontinuierlichen Signalrezeption und zur plektativen Architektur sind Teil der [Entstehungsgeschichte](research/Entstehungsgeschichte_2026-12-17.md). Both negative and inconclusive outcomes are retained.
 
