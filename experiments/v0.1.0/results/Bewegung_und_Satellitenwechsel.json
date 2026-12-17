@@ -1,0 +1,38 @@
+{
+  "test": "reference-free relative motion classification; no position inference",
+  "route_windows": 17,
+  "totals": {
+    "ideal": {
+      "observations": 150,
+      "decisive": 149,
+      "correct": 149,
+      "open_or_conflict": 1
+    },
+    "moderate": {
+      "observations": 148,
+      "decisive": 147,
+      "correct": 147,
+      "open_or_conflict": 1
+    },
+    "stress": {
+      "observations": 139,
+      "decisive": 138,
+      "correct": 138,
+      "open_or_conflict": 1
+    }
+  },
+  "handover_counts": {
+    "ideal": {
+      "new": 21,
+      "lost": 23
+    },
+    "moderate": {
+      "new": 23,
+      "lost": 25
+    },
+    "stress": {
+      "new": 28,
+      "lost": 30
+    }
+  }
+}

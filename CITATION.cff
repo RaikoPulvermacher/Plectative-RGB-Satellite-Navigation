@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this research project and follow the Pulvermacher Open Research License (PORL) v1.0."
+title: "Plectative RGB Satellite Navigation"
+type: software
+authors:
+  - family-names: Pulvermacher
+    given-names: Destiny Rai-Ko
+    orcid: "https://orcid.org/0009-0003-9431-1001"
+version: 0.2.0
+date-released: 2026-12-17
+repository-code: "https://github.com/RaikoPulvermacher/Plectative-RGB-Satellite-Navigation"
+license-url: "https://github.com/RaikoPulvermacher/Plectative-RGB-Satellite-Navigation/blob/main/LICENSE"
+abstract: "Exploratory synthetic experiments on local event-marker relations, plectative RGB provenance and a receiver-local origin. Derived from the Tensor of Realities and the plectative RGB spatial reconstruction project. Not an operational navigation system or verified physical theory."
+keywords:
+  - satellite navigation
+  - local event markers
+  - plectative RGB
+  - receiver-local origin
+  - sensor fusion
+  - synthetic experiments

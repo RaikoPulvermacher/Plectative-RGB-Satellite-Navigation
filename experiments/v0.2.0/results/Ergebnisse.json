@@ -1,0 +1,251 @@
+{
+  "seed": 421,
+  "receiver_origin": [
+    0,
+    0,
+    0
+  ],
+  "receiver_windows_per_scenario": 160,
+  "total_receiver_local_windows": 800,
+  "total_source_relations": 2400,
+  "global_clock": false,
+  "global_coordinates": false,
+  "geometric_generator": false,
+  "physical_signal_model": false,
+  "results": {
+    "ideal": {
+      "trials": 480,
+      "correct": 480,
+      "source_changes": 102
+    },
+    "einzelfehler": {
+      "trials": 480,
+      "correct": 480,
+      "source_changes": 100
+    },
+    "taktabweichung": {
+      "trials": 480,
+      "correct": 480,
+      "source_changes": 108
+    },
+    "ausfall": {
+      "source_changes": 116,
+      "trials": 480,
+      "unresolved": 114,
+      "correct": 366
+    },
+    "korreliert": {
+      "trials": 480,
+      "correct": 334,
+      "source_changes": 87,
+      "wrong": 146
+    }
+  },
+  "tests": {
+    "unabhaengige_uhrurspruenge_reihenfolge_duplikate": true,
+    "widerspruechliches_duplikat_erkannt": true,
+    "fehlende_information_bleibt_offen": true,
+    "absolute_hoehe_geschwindigkeit_nicht_erfunden": true,
+    "empfaenger_nullpunkt_konstant": true
+  },
+  "counterexample": {
+    "same_packets": [
+      {
+        "source": "G-9c7e7703",
+        "rgb": "G",
+        "local_window": "L-7e748821e1fd0e81dda47175",
+        "event": "d485060a71d7a83b69f4c9ed",
+        "previous": "86cde51b7f2bcdc2cb4cf6d9",
+        "tx_local": 673795953,
+        "rx_local": 702799431,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "high",
+        "spectral_power_band": "high",
+        "rotation": 0,
+        "term": [
+          0,
+          1,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "R-9d212743",
+        "rgb": "R",
+        "local_window": "L-7e748821e1fd0e81dda47175",
+        "event": "3f706c4598fe22c36864e2a7",
+        "previous": null,
+        "tx_local": 884689817,
+        "rx_local": 702799410,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "B-412255c1",
+        "rgb": "B",
+        "local_window": "L-7e748821e1fd0e81dda47175",
+        "event": "818fd8d403dc9fa431939d4b",
+        "previous": "34421117e146da7081af5851",
+        "tx_local": 271463784,
+        "rx_local": 702799452,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 2,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "B-412255c1",
+        "rgb": "B",
+        "local_window": "L-7e748821e1fd0e81dda47175",
+        "event": "34421117e146da7081af5851",
+        "previous": null,
+        "tx_local": 271463772,
+        "rx_local": 702799440,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 0,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "G-9c7e7703",
+        "rgb": "G",
+        "local_window": "L-7e748821e1fd0e81dda47175",
+        "event": "86cde51b7f2bcdc2cb4cf6d9",
+        "previous": null,
+        "tx_local": 673795941,
+        "rx_local": 702799423,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          0,
+          0,
+          1
+        ],
+        "receipt_logged": true
+      },
+      {
+        "source": "R-9d212743",
+        "rgb": "R",
+        "local_window": "L-7e748821e1fd0e81dda47175",
+        "event": "1fdf53eb88d0db926088341b",
+        "previous": "3f706c4598fe22c36864e2a7",
+        "tx_local": 884689829,
+        "rx_local": 702799422,
+        "tx_frequency_band": "nominal",
+        "rx_frequency_band": "nominal",
+        "spectral_power_band": "normal",
+        "rotation": 1,
+        "term": [
+          1,
+          0,
+          0
+        ],
+        "receipt_logged": true
+      }
+    ],
+    "distinct_possible_assignments": [
+      {
+        "interpretation": "Auto steht; Quellen bewegen sich relativ dazu",
+        "speed": "0 km/h",
+        "height": "100 m"
+      },
+      {
+        "interpretation": "Auto bewegt sich; Quellenbewegungen nicht vorgegeben",
+        "speed": "90 km/h",
+        "height": "900 m"
+      }
+    ],
+    "inference": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "sources": {
+        "G-9c7e7703": {
+          "rgb": "G",
+          "relation": "naehert",
+          "marker": "naehert",
+          "frequency": "naehert",
+          "spectral": "naehert",
+          "conflicting_features": false
+        },
+        "B-412255c1": {
+          "rgb": "B",
+          "relation": "gleich",
+          "marker": "gleich",
+          "frequency": "gleich",
+          "spectral": "gleich",
+          "conflicting_features": false
+        },
+        "R-9d212743": {
+          "rgb": "R",
+          "relation": "gleich",
+          "marker": "gleich",
+          "frequency": "gleich",
+          "spectral": "gleich",
+          "conflicting_features": false
+        }
+      },
+      "plektative": {
+        "naehert": {
+          "terms_BGR": [
+            0,
+            1,
+            0
+          ],
+          "color": "G"
+        },
+        "gleich": {
+          "terms_BGR": [
+            1,
+            0,
+            1
+          ],
+          "color": "RB"
+        },
+        "entfernt": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        },
+        "offen": {
+          "terms_BGR": [
+            0,
+            0,
+            0
+          ],
+          "color": "unbekannt"
+        }
+      },
+      "receiver_speed": "nicht_identifizierbar",
+      "receiver_height": "nicht_identifizierbar"
+    },
+    "conclusion": "Der Symbolgenerator kennt keine Abbildung von diesen Zahlen auf Marker. Daher keine Identifikation absoluter Werte."
+  }
+}
