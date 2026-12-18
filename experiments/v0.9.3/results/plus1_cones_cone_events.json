@@ -1,0 +1,38 @@
+[
+  {
+    "step": 1,
+    "action": "merge",
+    "big_cone": 14,
+    "small_cone": 15,
+    "ratio": 1.0,
+    "big_span": 7,
+    "small_span": 7
+  },
+  {
+    "step": 4,
+    "action": "merge",
+    "big_cone": 26,
+    "small_cone": 27,
+    "ratio": 1.0,
+    "big_span": 7,
+    "small_span": 7
+  },
+  {
+    "step": 15,
+    "action": "absorb",
+    "big_cone": 35,
+    "small_cone": 16,
+    "ratio": 2.0,
+    "big_span": 14,
+    "small_span": 7
+  },
+  {
+    "step": 45,
+    "action": "absorb",
+    "big_cone": 17,
+    "small_cone": 39,
+    "ratio": 3.5,
+    "big_span": 7,
+    "small_span": 2
+  }
+]

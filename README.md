@@ -58,7 +58,7 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 
 ## Entwicklungsarchiv / Development archive · 17.–18.12.2026
 
-**Aktueller getesteter Entwicklungsstand / Latest tested development snapshot: v0.9.2.** Die Nummern kennzeichnen die zeitliche Reihenfolge der Forschungsprototypen, keine formalen Software-Releases. / Version numbers identify chronological research snapshots, not formal software releases.
+**Aktueller getesteter Entwicklungsstand / Latest tested development snapshot: v0.9.3.** Die Nummern kennzeichnen die zeitliche Reihenfolge der Forschungsprototypen, keine formalen Software-Releases. / Version numbers identify chronological research snapshots, not formal software releases.
 
 | Version | Folgeversuch / Follow-up | Ergebnis / Result |
 |---|---|---|
@@ -100,3 +100,7 @@ python Plektativ_RGB_Lokaler_Nullpunkt.py
 **Grenzen / Limits:** v0.1.0 verwendet vereinfachte Geometrie und Doppler zur Erzeugung synthetischer Daten; v0.2.0 verwendet vorgegebene Symbolmuster und prüft das Protokoll, nicht elektromagnetische Physik. Weder eine unabhängige physikalische Vorhersage noch eine tatsächliche absolute Positions-, Höhen- oder Geschwindigkeitsbestimmung oder Nanometergenauigkeit wurde nachgewiesen. / v0.1.0 uses simplified geometry and Doppler to generate synthetic data; v0.2.0 uses predefined symbolic patterns and tests the protocol rather than electromagnetism. Neither version establishes independent physical predictions, actual absolute localization, altitude or speed estimation, or nanometre accuracy.
 
 Die Forschungsidee stammt von Destiny Rai-Ko Pulvermacher. KI-Unterstützung bei Formalisierung, Implementierung, Literaturvergleich, Testausführung und Manuskript wird dokumentiert. Die ursprünglichen Versuchsstände und die neuen Folgeversuche bleiben getrennt archiviert. / Research concept by Destiny Rai-Ko Pulvermacher; AI assistance in formalization, implementation, literature comparison, testing and manuscript preparation is documented. The original tested versions and follow-up trials are archived separately.
+
+### v0.9.3 – Direkte plektative Markerfusion
+
+[Versuch / experiment](experiments/v0.9.3/README.md): 17.315 Marker, 478 direkt verbundene Prim-Bündel. Keine v0.9.2-Zusatzkalibrierung; Fehler bleiben sichtbar. Eigenständige metrische Satellitenkorrektur unbestimmt. / Direct joined marker bundles without additional calibration; independent satellite metric correction remains undetermined.

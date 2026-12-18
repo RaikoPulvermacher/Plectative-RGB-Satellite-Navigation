@@ -1,0 +1,20 @@
+{
+  "fields": [
+    "unwrapped_drift_ticks",
+    "kick_ticks"
+  ],
+  "trace_files": [
+    "native_trace_210d9c9d683f4454935b.jsonl.gz",
+    "native_trace_31876e95eebc3624b9f0.jsonl.gz",
+    "native_trace_4c13f056f710bc4a6e90.jsonl.gz",
+    "native_trace_88dd6e673c4751dcba03.jsonl.gz"
+  ],
+  "store": {
+    "unwrapped_drift_ticks": "raw_arrays_unwrapped_drift_ticks.npy.gz",
+    "kick_ticks": "raw_arrays_kick_ticks.npy.gz"
+  },
+  "unique_arrays": {
+    "unwrapped_drift_ticks": 459,
+    "kick_ticks": 1
+  }
+}
