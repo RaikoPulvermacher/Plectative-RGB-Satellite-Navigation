@@ -1,0 +1,22 @@
+{
+  "fields": [
+    "native_drift_ticks"
+  ],
+  "trace_files": [
+    "native_blackout_tensor.jsonl.gz",
+    "native_halt_tensor.jsonl.gz",
+    "native_ideal_tensor.jsonl.gz",
+    "native_moderate_tensor.jsonl.gz",
+    "v09_frozen_tensor.jsonl.gz",
+    "v09_live_blackout_tensor.jsonl.gz",
+    "v09_live_halt_tensor.jsonl.gz",
+    "v09_live_no_reference_tensor.jsonl.gz",
+    "v09_live_tensor.jsonl.gz"
+  ],
+  "store": {
+    "native_drift_ticks": "raw_arrays_native_drift_ticks.npy.gz"
+  },
+  "unique_arrays": {
+    "native_drift_ticks": 459
+  }
+}
