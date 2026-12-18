@@ -26,7 +26,7 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 
 ## Experimente / Experiments
 
-**Chronologie / Chronology:** v0.1.0 → v0.2.0 → v0.3.0 → v0.4.0 → v0.5.0 → v0.6.0 → v0.7.0 → v0.8.0 → v0.9.0 → v0.9.1. Die Working Papers beziehen sich unverändert auf v0.2.0. / The working papers continue to document v0.2.0.
+**Chronologie / Chronology:** v0.1.0 → v0.2.0 → v0.3.0 → v0.4.0 → v0.5.0 → v0.6.0 → v0.7.0 → v0.8.0 → v0.9.0 → v0.9.1 → v0.9.2. Die Working Papers beziehen sich unverändert auf v0.2.0. / The working papers continue to document v0.2.0.
 
 | Version | Versuchsaufbau / Design | Dokumentation / Documentation |
 |---|---|---|
@@ -58,7 +58,7 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 
 ## Entwicklungsarchiv / Development archive · 17.–18.12.2026
 
-**Aktueller getesteter Entwicklungsstand / Latest tested development snapshot: v0.9.1.** Die Nummern kennzeichnen die zeitliche Reihenfolge der Forschungsprototypen, keine formalen Software-Releases. / Version numbers identify chronological research snapshots, not formal software releases.
+**Aktueller getesteter Entwicklungsstand / Latest tested development snapshot: v0.9.2.** Die Nummern kennzeichnen die zeitliche Reihenfolge der Forschungsprototypen, keine formalen Software-Releases. / Version numbers identify chronological research snapshots, not formal software releases.
 
 | Version | Folgeversuch / Follow-up | Ergebnis / Result |
 |---|---|---|
@@ -74,6 +74,8 @@ Beide Manuskripte dokumentieren den ursprünglichen Stand v0.1.0–v0.2.0 einsch
 | v0.9.0 | [TensorSim-Integration, lokale Marker und Fahrzeug-/Kartenkalibrierung](experiments/v0.9.0/README.md) | Original-TensorSim-Schalenprofile, v0.8-Empfänger und separater hypothetisch kalibrierter Signalzweig. Verbesserungen unter Modellannahmen; Kontrollversuche mit konstanten Schalenkosten, Profilwechsel und Uhrenratenfehler. / Original TensorSim profiles with conditional reference-aided navigation and ablations; not physical GNSS validation. |
 
 | v0.9.1 | [Dynamische Original-TensorSim-Integration (Standardkonfiguration)](experiments/v0.9.1/README.md) | 9 Hauptfahrten, 42.230 Marker; live native Phasebeobachtungen ohne neu erfundene physikalische Laufzeitzuordnung, originale Kegelregeln verifiziert. Position bleibt unverändert ohne definierte Signal-Messschnittstelle; separater historischer Adapter-Negativversuch. / Live native TensorSim phase observation with unmodified normal v0.8 markers and explicit missing physical measurement interface. |
+
+| v0.9.2 | [Aktive lokale Kartenkorrektur mit empirischem Markerbandvergleich](experiments/v0.9.2/README.md) | 16 Testfahrten und 78.144 Testmarker. Bei −1 % Sensorbias in einem Modellfall 52,417 → 0,280 m Zielabweichung; Phase-blinde Kontrolle identisch, weitere Fehlfälle. Keine spezifische Genauigkeitsverbesserung durch TensorSim-Phasen belegt. / Active conditional correction, no independent phase advantage. |
 
 Die Korrekturen der Urheberin zur Beobachterperspektive, zur kontinuierlichen Signalrezeption und zur plektativen Architektur sind Teil der [Entstehungsgeschichte](research/Entstehungsgeschichte_2026-12-17.md). Both negative and inconclusive outcomes are retained.
 

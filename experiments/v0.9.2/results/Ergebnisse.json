@@ -1,0 +1,857 @@
+{
+  "calibration_phase_frames": 650,
+  "calibration_bands": [
+    [
+      0,
+      999
+    ],
+    [
+      1000,
+      1999
+    ],
+    [
+      2000,
+      2999
+    ],
+    [
+      3000,
+      3999
+    ],
+    [
+      4000,
+      4999
+    ],
+    [
+      5000,
+      5999
+    ],
+    [
+      6000,
+      6999
+    ],
+    [
+      7000,
+      7999
+    ],
+    [
+      8000,
+      8999
+    ],
+    [
+      9000,
+      9999
+    ],
+    [
+      10000,
+      10999
+    ],
+    [
+      11000,
+      11999
+    ],
+    [
+      12000,
+      12999
+    ],
+    [
+      13000,
+      13999
+    ],
+    [
+      14000,
+      14999
+    ],
+    [
+      15000,
+      15999
+    ]
+  ],
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "route_m": 5222.582,
+  "subband_collision": {
+    "markers": 480,
+    "identical_full_marker_streams": true,
+    "distinct_true_steps_mm": [
+      8000,
+      8999
+    ],
+    "note": "Native TensorSim phases also identical for same software schedule. No physical sub-band speed determination from these signals."
+  },
+  "scenarios": {
+    "ideal": {
+      "mode": "phase",
+      "markers": 5484,
+      "ticks": 457,
+      "arrival": true,
+      "destination_error_m": 0.0,
+      "truth_travel_m": 5222.582,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 456,
+        "interval_contains_true_step": 456
+      },
+      "map_error": {
+        "mean_abs_m": 0.0,
+        "max_abs_m": 0.0,
+        "end_signed_m": 0.0
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 0.0,
+        "max_abs_m": 0.0,
+        "end_signed_m": 0.0
+      },
+      "tensor_steps": 457,
+      "native": {
+        "linked_markers": 5484,
+        "distinct_phase_observations": 457,
+        "distinct_sources": 12,
+        "phase_changed_records": 457,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5484,
+        "source_units": 12,
+        "bundles": 149,
+        "complete_bundles": 148,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 0,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "moderate": {
+      "mode": "phase",
+      "markers": 5218,
+      "ticks": 458,
+      "arrival": true,
+      "destination_error_m": -14.053,
+      "truth_travel_m": 5208.529,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 457,
+        "interval_contains_true_step": 457,
+        "changed": 142
+      },
+      "map_error": {
+        "mean_abs_m": 6.914545851528384,
+        "max_abs_m": 14.137,
+        "end_signed_m": 14.096
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 5.294419213973799,
+        "max_abs_m": 11.046,
+        "end_signed_m": 10.992
+      },
+      "tensor_steps": 458,
+      "native": {
+        "linked_markers": 5218,
+        "distinct_phase_observations": 458,
+        "distinct_sources": 12,
+        "phase_changed_records": 458,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5218,
+        "source_units": 12,
+        "bundles": 135,
+        "complete_bundles": 134,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 263,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "plus1_off": {
+      "mode": "off",
+      "markers": 5173,
+      "ticks": 454,
+      "arrival": true,
+      "destination_error_m": -52.382,
+      "truth_travel_m": 5170.2,
+      "fix_counts": {
+        "disabled": 454
+      },
+      "map_error": {
+        "mean_abs_m": 25.46581718061674,
+        "max_abs_m": 52.384,
+        "end_signed_m": 52.384
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.46581718061674,
+        "max_abs_m": 52.384,
+        "end_signed_m": 52.384
+      },
+      "tensor_steps": 454,
+      "native": {
+        "linked_markers": 5173,
+        "distinct_phase_observations": 454,
+        "distinct_sources": 12,
+        "phase_changed_records": 454,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5173,
+        "source_units": 12,
+        "bundles": 134,
+        "complete_bundles": 133,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 261,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "plus1_phase": {
+      "mode": "phase",
+      "markers": 5173,
+      "ticks": 454,
+      "arrival": true,
+      "destination_error_m": -52.382,
+      "truth_travel_m": 5170.2,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 453,
+        "interval_contains_true_step": 453
+      },
+      "map_error": {
+        "mean_abs_m": 25.46581718061674,
+        "max_abs_m": 52.384,
+        "end_signed_m": 52.384
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.46581718061674,
+        "max_abs_m": 52.384,
+        "end_signed_m": 52.384
+      },
+      "tensor_steps": 454,
+      "native": {
+        "linked_markers": 5173,
+        "distinct_phase_observations": 454,
+        "distinct_sources": 12,
+        "phase_changed_records": 454,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5173,
+        "source_units": 12,
+        "bundles": 134,
+        "complete_bundles": 133,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 261,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "minus1_off": {
+      "mode": "off",
+      "markers": 5309,
+      "ticks": 466,
+      "arrival": true,
+      "destination_error_m": 52.417,
+      "truth_travel_m": 5274.999,
+      "fix_counts": {
+        "disabled": 466
+      },
+      "map_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "tensor_steps": 466,
+      "native": {
+        "linked_markers": 5309,
+        "distinct_phase_observations": 466,
+        "distinct_sources": 12,
+        "phase_changed_records": 466,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5309,
+        "source_units": 12,
+        "bundles": 135,
+        "complete_bundles": 134,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 269,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "minus1_phase": {
+      "mode": "phase",
+      "markers": 5218,
+      "ticks": 458,
+      "arrival": true,
+      "destination_error_m": 0.28,
+      "truth_travel_m": 5222.862,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 457,
+        "changed": 435,
+        "interval_contains_true_step": 457
+      },
+      "map_error": {
+        "mean_abs_m": 0.09273144104803493,
+        "max_abs_m": 0.28,
+        "end_signed_m": -0.239
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.320596069868994,
+        "max_abs_m": 51.714,
+        "end_signed_m": -51.673
+      },
+      "tensor_steps": 458,
+      "native": {
+        "linked_markers": 5218,
+        "distinct_phase_observations": 458,
+        "distinct_sources": 12,
+        "phase_changed_records": 458,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5218,
+        "source_units": 12,
+        "bundles": 135,
+        "complete_bundles": 134,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 263,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "minus1_blind": {
+      "mode": "blind",
+      "markers": 5218,
+      "ticks": 458,
+      "arrival": true,
+      "destination_error_m": 0.28,
+      "truth_travel_m": 5222.862,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 457,
+        "changed": 435,
+        "interval_contains_true_step": 457
+      },
+      "map_error": {
+        "mean_abs_m": 0.09273144104803493,
+        "max_abs_m": 0.28,
+        "end_signed_m": -0.239
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.320596069868994,
+        "max_abs_m": 51.714,
+        "end_signed_m": -51.673
+      },
+      "tensor_steps": 458,
+      "native": {
+        "linked_markers": 5218,
+        "distinct_phase_observations": 458,
+        "distinct_sources": 12,
+        "phase_changed_records": 458,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5218,
+        "source_units": 12,
+        "bundles": 135,
+        "complete_bundles": 134,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 263,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "minus1_frozen": {
+      "mode": "phase",
+      "markers": 5309,
+      "ticks": 466,
+      "arrival": true,
+      "destination_error_m": 52.417,
+      "truth_travel_m": 5274.999,
+      "fix_counts": {
+        "insufficient": 1,
+        "unknown_phase": 465
+      },
+      "map_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "tensor_steps": 0,
+      "native": {
+        "linked_markers": 5309,
+        "distinct_phase_observations": 1,
+        "distinct_sources": 12,
+        "phase_changed_records": 0,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5309,
+        "source_units": 12,
+        "bundles": 135,
+        "complete_bundles": 134,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 269,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "minus1_blackout": {
+      "mode": "phase",
+      "markers": 0,
+      "ticks": 466,
+      "arrival": true,
+      "destination_error_m": 52.417,
+      "truth_travel_m": 5274.999,
+      "fix_counts": {
+        "insufficient": 466
+      },
+      "map_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "tensor_steps": 466,
+      "native": {
+        "linked_markers": 0,
+        "distinct_phase_observations": 0,
+        "distinct_sources": 0,
+        "phase_changed_records": 0,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 0,
+        "source_units": 0,
+        "bundles": 0,
+        "complete_bundles": 0,
+        "largest_bundle": 0,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 0,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "fractional_plus": {
+      "mode": "phase",
+      "markers": 4861,
+      "ticks": 427,
+      "arrival": true,
+      "destination_error_m": -52.099,
+      "truth_travel_m": 5170.483,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 426,
+        "interval_contains_true_step": 426
+      },
+      "map_error": {
+        "mean_abs_m": 25.04037704918033,
+        "max_abs_m": 52.222,
+        "end_signed_m": 52.222
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.04037704918033,
+        "max_abs_m": 52.222,
+        "end_signed_m": 52.222
+      },
+      "tensor_steps": 427,
+      "native": {
+        "linked_markers": 4861,
+        "distinct_phase_observations": 427,
+        "distinct_sources": 12,
+        "phase_changed_records": 427,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 4861,
+        "source_units": 12,
+        "bundles": 130,
+        "complete_bundles": 129,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 248,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "fractional_minus": {
+      "mode": "phase",
+      "markers": 5022,
+      "ticks": 441,
+      "arrival": true,
+      "destination_error_m": 52.169,
+      "truth_travel_m": 5274.751,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 440,
+        "interval_contains_true_step": 440,
+        "changed": 1
+      },
+      "map_error": {
+        "mean_abs_m": 25.580891156462584,
+        "max_abs_m": 52.169,
+        "end_signed_m": -52.1
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.581061224489797,
+        "max_abs_m": 52.194,
+        "end_signed_m": -52.125
+      },
+      "tensor_steps": 441,
+      "native": {
+        "linked_markers": 5022,
+        "distinct_phase_observations": 441,
+        "distinct_sources": 12,
+        "phase_changed_records": 441,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5022,
+        "source_units": 12,
+        "bundles": 132,
+        "complete_bundles": 131,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 256,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "fractional_minus_off": {
+      "mode": "off",
+      "markers": 5022,
+      "ticks": 441,
+      "arrival": true,
+      "destination_error_m": 52.195,
+      "truth_travel_m": 5274.777,
+      "fix_counts": {
+        "disabled": 441
+      },
+      "map_error": {
+        "mean_abs_m": 25.581065759637188,
+        "max_abs_m": 52.195,
+        "end_signed_m": -52.126
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.581065759637188,
+        "max_abs_m": 52.195,
+        "end_signed_m": -52.126
+      },
+      "tensor_steps": 441,
+      "native": {
+        "linked_markers": 5022,
+        "distinct_phase_observations": 441,
+        "distinct_sources": 12,
+        "phase_changed_records": 441,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5022,
+        "source_units": 12,
+        "bundles": 132,
+        "complete_bundles": 131,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 256,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "wrong_start": {
+      "mode": "phase",
+      "markers": 5484,
+      "ticks": 457,
+      "arrival": true,
+      "destination_error_m": 150.0,
+      "truth_travel_m": 5222.582,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 456,
+        "interval_contains_true_step": 456
+      },
+      "map_error": {
+        "mean_abs_m": 150.0,
+        "max_abs_m": 150.0,
+        "end_signed_m": -150.0
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 150.0,
+        "max_abs_m": 150.0,
+        "end_signed_m": -150.0
+      },
+      "tensor_steps": 457,
+      "native": {
+        "linked_markers": 5484,
+        "distinct_phase_observations": 457,
+        "distinct_sources": 12,
+        "phase_changed_records": 457,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5484,
+        "source_units": 12,
+        "bundles": 149,
+        "complete_bundles": 148,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 0,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "stationary": {
+      "mode": "phase",
+      "markers": 5126,
+      "ticks": 450,
+      "arrival": false,
+      "destination_error_m": null,
+      "truth_travel_m": 0.0,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 449,
+        "interval_contains_true_step": 449
+      },
+      "map_error": {
+        "mean_abs_m": 0.0,
+        "max_abs_m": 0.0,
+        "end_signed_m": 0.0
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 0.0,
+        "max_abs_m": 0.0,
+        "end_signed_m": 0.0
+      },
+      "tensor_steps": 450,
+      "native": {
+        "linked_markers": 5126,
+        "distinct_phase_observations": 450,
+        "distinct_sources": 12,
+        "phase_changed_records": 450,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5126,
+        "source_units": 12,
+        "bundles": 134,
+        "complete_bundles": 133,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 260,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "clock_mismatch": {
+      "mode": "phase",
+      "markers": 5309,
+      "ticks": 466,
+      "arrival": true,
+      "destination_error_m": 52.417,
+      "truth_travel_m": 5274.999,
+      "fix_counts": {
+        "insufficient": 1,
+        "open": 465
+      },
+      "map_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.783349785407726,
+        "max_abs_m": 52.417,
+        "end_signed_m": -52.41
+      },
+      "tensor_steps": 466,
+      "native": {
+        "linked_markers": 5309,
+        "distinct_phase_observations": 466,
+        "distinct_sources": 12,
+        "phase_changed_records": 466,
+        "theta_changed_records": 0,
+        "cone_event_observations": 0
+      },
+      "journal": {
+        "journal_events": 5309,
+        "source_units": 12,
+        "bundles": 135,
+        "complete_bundles": 134,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 269,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "cones_enabled": {
+      "mode": "phase",
+      "markers": 5218,
+      "ticks": 458,
+      "arrival": true,
+      "destination_error_m": 0.28,
+      "truth_travel_m": 5222.862,
+      "fix_counts": {
+        "insufficient": 1,
+        "resolved": 457,
+        "changed": 435,
+        "interval_contains_true_step": 457
+      },
+      "map_error": {
+        "mean_abs_m": 0.09273144104803493,
+        "max_abs_m": 0.28,
+        "end_signed_m": -0.239
+      },
+      "paired_sensor_only_error": {
+        "mean_abs_m": 25.320596069868994,
+        "max_abs_m": 51.714,
+        "end_signed_m": -51.673
+      },
+      "tensor_steps": 458,
+      "native": {
+        "linked_markers": 5218,
+        "distinct_phase_observations": 458,
+        "distinct_sources": 12,
+        "phase_changed_records": 458,
+        "theta_changed_records": 0,
+        "cone_event_observations": 4
+      },
+      "journal": {
+        "journal_events": 5218,
+        "source_units": 12,
+        "bundles": 135,
+        "complete_bundles": 134,
+        "largest_bundle": 97,
+        "duplicates": 0,
+        "conflicts": 0,
+        "missing_predecessors": 263,
+        "reconstructed_receipt_order": true,
+        "final_source_terms_BGR": [
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "assumptions": [
+    "Original v0.8 channel deliberately has symbolic coarse velocity-dependent path cells; retained unchanged.",
+    "Independent calibration runs are simulated known velocity standards at band endpoints, not live truth input.",
+    "Actual native TensorSim phase frame fingerprints index calibration records; this is a shared repeatable model-state reference, not a physical phase-to-speed conversion or global timestamp passed into receiver.",
+    "A phase-agnostic control uses the same pooled calibration without a phase key. Frozen and blackout controls.",
+    "Match exact source-local clock interval signatures across at least 6 consecutive-linked sources, all RGB labels. Correct sensor only within empirically compatible bands, preserve reported value otherwise.",
+    "Calibration matching does not validate physical signal propagation; TensorSim phases depend on software event order and are not calibrated physical measurements."
+  ]
+}
