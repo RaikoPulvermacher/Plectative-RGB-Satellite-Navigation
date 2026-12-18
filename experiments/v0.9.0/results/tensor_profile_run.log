@@ -1,0 +1,2 @@
+matched {'nodes': 1881, 'shell_count': 241, 'events': 16, 'event_types': {'merge': 8, 'absorb': 7, 'repel': 1}, 'geometry_invariant': True}
+mismatch {'nodes': 911, 'shell_count': 241, 'events': 9, 'event_types': {'repel': 5, 'absorb': 2, 'merge': 2}, 'geometry_invariant': True}

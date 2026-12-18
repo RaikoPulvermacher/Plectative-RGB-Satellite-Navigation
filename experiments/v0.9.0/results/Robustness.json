@@ -1,0 +1,799 @@
+{
+  "records": [
+    {
+      "seed": 20,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.385,
+      "mean_abs_progress_error_m": 2.1714442013129105,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5187
+    },
+    {
+      "seed": 20,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.385,
+      "mean_abs_progress_error_m": 2.1714442013129105,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5187
+    },
+    {
+      "seed": 20,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.385,
+      "mean_abs_progress_error_m": 2.1714442013129105,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5187
+    },
+    {
+      "seed": 20,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -2.385,
+      "mean_abs_progress_error_m": 2.8648096280087527,
+      "fixes": {
+        "open": 138,
+        "resolved": 214,
+        "changed": 43,
+        "band_contains_truth": 214,
+        "insufficient": 105
+      },
+      "ticks": 457,
+      "markers": 4163
+    },
+    {
+      "seed": 20,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -2.385,
+      "mean_abs_progress_error_m": 4.436606126914661,
+      "fixes": {
+        "resolved": 246,
+        "changed": 108,
+        "band_contains_truth": 182,
+        "open": 106,
+        "insufficient": 105
+      },
+      "ticks": 457,
+      "markers": 4163
+    },
+    {
+      "seed": 20,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -2.385,
+      "mean_abs_progress_error_m": 2.8648096280087527,
+      "fixes": {
+        "open": 138,
+        "resolved": 214,
+        "changed": 43,
+        "band_contains_truth": 214,
+        "insufficient": 105
+      },
+      "ticks": 457,
+      "markers": 4163
+    },
+    {
+      "seed": 21,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.482,
+      "mean_abs_progress_error_m": 2.1992910284463894,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5222
+    },
+    {
+      "seed": 21,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.482,
+      "mean_abs_progress_error_m": 2.1992910284463894,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5222
+    },
+    {
+      "seed": 21,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.482,
+      "mean_abs_progress_error_m": 2.1992910284463894,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5222
+    },
+    {
+      "seed": 21,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -5.247,
+      "mean_abs_progress_error_m": 3.2156433260393875,
+      "fixes": {
+        "insufficient": 118,
+        "open": 190,
+        "resolved": 149,
+        "changed": 35,
+        "band_contains_truth": 149
+      },
+      "ticks": 457,
+      "markers": 4124
+    },
+    {
+      "seed": 21,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -5.247,
+      "mean_abs_progress_error_m": 4.033763676148796,
+      "fixes": {
+        "insufficient": 118,
+        "open": 169,
+        "resolved": 170,
+        "changed": 67,
+        "band_contains_truth": 143
+      },
+      "ticks": 457,
+      "markers": 4124
+    },
+    {
+      "seed": 21,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -5.247,
+      "mean_abs_progress_error_m": 3.2156433260393875,
+      "fixes": {
+        "insufficient": 118,
+        "open": 190,
+        "resolved": 149,
+        "changed": 35,
+        "band_contains_truth": 149
+      },
+      "ticks": 457,
+      "markers": 4124
+    },
+    {
+      "seed": 22,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.352,
+      "mean_abs_progress_error_m": 2.167706783369803,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5213
+    },
+    {
+      "seed": 22,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.352,
+      "mean_abs_progress_error_m": 2.167706783369803,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5213
+    },
+    {
+      "seed": 22,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.352,
+      "mean_abs_progress_error_m": 2.167706783369803,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5213
+    },
+    {
+      "seed": 22,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -2.352,
+      "mean_abs_progress_error_m": 2.8804398249452956,
+      "fixes": {
+        "resolved": 194,
+        "changed": 39,
+        "band_contains_truth": 194,
+        "insufficient": 128,
+        "open": 135
+      },
+      "ticks": 457,
+      "markers": 4057
+    },
+    {
+      "seed": 22,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -2.352,
+      "mean_abs_progress_error_m": 3.4940765864332604,
+      "fixes": {
+        "resolved": 209,
+        "changed": 80,
+        "band_contains_truth": 173,
+        "insufficient": 128,
+        "open": 120
+      },
+      "ticks": 457,
+      "markers": 4057
+    },
+    {
+      "seed": 22,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -2.352,
+      "mean_abs_progress_error_m": 2.8804398249452956,
+      "fixes": {
+        "resolved": 194,
+        "changed": 39,
+        "band_contains_truth": 194,
+        "insufficient": 128,
+        "open": 135
+      },
+      "ticks": 457,
+      "markers": 4057
+    },
+    {
+      "seed": 23,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.463,
+      "mean_abs_progress_error_m": 2.179958424507659,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5238
+    },
+    {
+      "seed": 23,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.463,
+      "mean_abs_progress_error_m": 2.179958424507659,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5238
+    },
+    {
+      "seed": 23,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.463,
+      "mean_abs_progress_error_m": 2.179958424507659,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5238
+    },
+    {
+      "seed": 23,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -2.463,
+      "mean_abs_progress_error_m": 2.803553610503282,
+      "fixes": {
+        "resolved": 190,
+        "changed": 47,
+        "band_contains_truth": 190,
+        "open": 148,
+        "insufficient": 119
+      },
+      "ticks": 457,
+      "markers": 4130
+    },
+    {
+      "seed": 23,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -2.463,
+      "mean_abs_progress_error_m": 2.8537045951859956,
+      "fixes": {
+        "resolved": 205,
+        "changed": 68,
+        "band_contains_truth": 176,
+        "open": 133,
+        "insufficient": 119
+      },
+      "ticks": 457,
+      "markers": 4130
+    },
+    {
+      "seed": 23,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -2.463,
+      "mean_abs_progress_error_m": 2.803553610503282,
+      "fixes": {
+        "resolved": 190,
+        "changed": 47,
+        "band_contains_truth": 190,
+        "open": 148,
+        "insufficient": 119
+      },
+      "ticks": 457,
+      "markers": 4130
+    },
+    {
+      "seed": 24,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.499,
+      "mean_abs_progress_error_m": 2.1828533916849016,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5230
+    },
+    {
+      "seed": 24,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.499,
+      "mean_abs_progress_error_m": 2.1828533916849016,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5230
+    },
+    {
+      "seed": 24,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.499,
+      "mean_abs_progress_error_m": 2.1828533916849016,
+      "fixes": {
+        "resolved": 456,
+        "changed": 82,
+        "band_contains_truth": 456,
+        "insufficient": 1
+      },
+      "ticks": 457,
+      "markers": 5230
+    },
+    {
+      "seed": 24,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -2.499,
+      "mean_abs_progress_error_m": 2.7296542669584247,
+      "fixes": {
+        "open": 161,
+        "insufficient": 129,
+        "resolved": 167,
+        "changed": 44,
+        "band_contains_truth": 167
+      },
+      "ticks": 457,
+      "markers": 4138
+    },
+    {
+      "seed": 24,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -8.323,
+      "mean_abs_progress_error_m": 3.5240610021786494,
+      "fixes": {
+        "open": 147,
+        "insufficient": 129,
+        "resolved": 183,
+        "changed": 74,
+        "band_contains_truth": 152
+      },
+      "ticks": 459,
+      "markers": 4156
+    },
+    {
+      "seed": 24,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -2.499,
+      "mean_abs_progress_error_m": 2.7296542669584247,
+      "fixes": {
+        "open": 161,
+        "insufficient": 129,
+        "resolved": 167,
+        "changed": 44,
+        "band_contains_truth": 167
+      },
+      "ticks": 457,
+      "markers": 4138
+    },
+    {
+      "seed": 25,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.539,
+      "mean_abs_progress_error_m": 2.177586433260394,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5251
+    },
+    {
+      "seed": 25,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.539,
+      "mean_abs_progress_error_m": 2.177586433260394,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5251
+    },
+    {
+      "seed": 25,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.539,
+      "mean_abs_progress_error_m": 2.177586433260394,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5251
+    },
+    {
+      "seed": 25,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -3.232,
+      "mean_abs_progress_error_m": 2.886695842450766,
+      "fixes": {
+        "resolved": 185,
+        "changed": 43,
+        "band_contains_truth": 185,
+        "insufficient": 121,
+        "open": 151
+      },
+      "ticks": 457,
+      "markers": 4089
+    },
+    {
+      "seed": 25,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -3.232,
+      "mean_abs_progress_error_m": 2.6244945295404816,
+      "fixes": {
+        "resolved": 194,
+        "changed": 59,
+        "band_contains_truth": 166,
+        "insufficient": 121,
+        "open": 142
+      },
+      "ticks": 457,
+      "markers": 4089
+    },
+    {
+      "seed": 25,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -3.232,
+      "mean_abs_progress_error_m": 2.886695842450766,
+      "fixes": {
+        "resolved": 185,
+        "changed": 43,
+        "band_contains_truth": 185,
+        "insufficient": 121,
+        "open": 151
+      },
+      "ticks": 457,
+      "markers": 4089
+    },
+    {
+      "seed": 26,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.388,
+      "mean_abs_progress_error_m": 2.1870437636761486,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5236
+    },
+    {
+      "seed": 26,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.388,
+      "mean_abs_progress_error_m": 2.1870437636761486,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5236
+    },
+    {
+      "seed": 26,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.388,
+      "mean_abs_progress_error_m": 2.1870437636761486,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5236
+    },
+    {
+      "seed": 26,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -0.554,
+      "mean_abs_progress_error_m": 2.670663755458515,
+      "fixes": {
+        "resolved": 199,
+        "changed": 45,
+        "band_contains_truth": 199,
+        "open": 143,
+        "insufficient": 116
+      },
+      "ticks": 458,
+      "markers": 4157
+    },
+    {
+      "seed": 26,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -1.542,
+      "mean_abs_progress_error_m": 4.641801310043668,
+      "fixes": {
+        "resolved": 243,
+        "changed": 120,
+        "band_contains_truth": 173,
+        "open": 99,
+        "insufficient": 116
+      },
+      "ticks": 458,
+      "markers": 4157
+    },
+    {
+      "seed": 26,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -0.554,
+      "mean_abs_progress_error_m": 2.670663755458515,
+      "fixes": {
+        "resolved": 199,
+        "changed": 45,
+        "band_contains_truth": 199,
+        "open": 143,
+        "insufficient": 116
+      },
+      "ticks": 458,
+      "markers": 4157
+    },
+    {
+      "seed": 27,
+      "condition": "moderate",
+      "model": "tensor",
+      "destination_error_m": -2.487,
+      "mean_abs_progress_error_m": 2.1951663019693655,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5208
+    },
+    {
+      "seed": 27,
+      "condition": "moderate",
+      "model": "flat",
+      "destination_error_m": -2.487,
+      "mean_abs_progress_error_m": 2.1951663019693655,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5208
+    },
+    {
+      "seed": 27,
+      "condition": "moderate",
+      "model": "scale_matched",
+      "destination_error_m": -2.487,
+      "mean_abs_progress_error_m": 2.1951663019693655,
+      "fixes": {
+        "resolved": 457,
+        "changed": 82,
+        "band_contains_truth": 457
+      },
+      "ticks": 457,
+      "markers": 5208
+    },
+    {
+      "seed": 27,
+      "condition": "stress",
+      "model": "tensor",
+      "destination_error_m": -3.647,
+      "mean_abs_progress_error_m": 2.7669277899343543,
+      "fixes": {
+        "insufficient": 120,
+        "open": 195,
+        "resolved": 142,
+        "changed": 40,
+        "band_contains_truth": 142
+      },
+      "ticks": 457,
+      "markers": 4137
+    },
+    {
+      "seed": 27,
+      "condition": "stress",
+      "model": "flat",
+      "destination_error_m": -0.833,
+      "mean_abs_progress_error_m": 2.56008533916849,
+      "fixes": {
+        "insufficient": 120,
+        "open": 160,
+        "resolved": 177,
+        "changed": 71,
+        "band_contains_truth": 129
+      },
+      "ticks": 457,
+      "markers": 4137
+    },
+    {
+      "seed": 27,
+      "condition": "stress",
+      "model": "scale_matched",
+      "destination_error_m": -3.647,
+      "mean_abs_progress_error_m": 2.7669277899343543,
+      "fixes": {
+        "insufficient": 120,
+        "open": 195,
+        "resolved": 142,
+        "changed": 40,
+        "band_contains_truth": 142
+      },
+      "ticks": 457,
+      "markers": 4137
+    }
+  ],
+  "groups": {
+    "moderate": {
+      "tensor": {
+        "n": 8,
+        "arrival_count": 8,
+        "mean_abs_destination_error_m": 2.449375,
+        "max_abs_destination_error_m": 2.539,
+        "mean_progress_error_m": 2.1826312910284464,
+        "resolved": 3653,
+        "resolved_containing_truth": 3653,
+        "ticks": 3656
+      },
+      "flat": {
+        "n": 8,
+        "arrival_count": 8,
+        "mean_abs_destination_error_m": 2.449375,
+        "max_abs_destination_error_m": 2.539,
+        "mean_progress_error_m": 2.1826312910284464,
+        "resolved": 3653,
+        "resolved_containing_truth": 3653,
+        "ticks": 3656
+      },
+      "scale_matched": {
+        "n": 8,
+        "arrival_count": 8,
+        "mean_abs_destination_error_m": 2.449375,
+        "max_abs_destination_error_m": 2.539,
+        "mean_progress_error_m": 2.1826312910284464,
+        "resolved": 3653,
+        "resolved_containing_truth": 3653,
+        "ticks": 3656
+      }
+    },
+    "stress": {
+      "tensor": {
+        "n": 8,
+        "arrival_count": 8,
+        "mean_abs_destination_error_m": 2.797375,
+        "max_abs_destination_error_m": 5.247,
+        "mean_progress_error_m": 2.8522985055373473,
+        "resolved": 1440,
+        "resolved_containing_truth": 1440,
+        "ticks": 3657
+      },
+      "flat": {
+        "n": 8,
+        "arrival_count": 8,
+        "mean_abs_destination_error_m": 3.297125,
+        "max_abs_destination_error_m": 8.323,
+        "mean_progress_error_m": 3.5210741457017503,
+        "resolved": 1627,
+        "resolved_containing_truth": 1294,
+        "ticks": 3659
+      },
+      "scale_matched": {
+        "n": 8,
+        "arrival_count": 8,
+        "mean_abs_destination_error_m": 2.797375,
+        "max_abs_destination_error_m": 5.247,
+        "mean_progress_error_m": 2.8522985055373473,
+        "resolved": 1440,
+        "resolved_containing_truth": 1440,
+        "ticks": 3657
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+completed pair 20
+completed pair 21
+completed pair 22
+completed pair 23
+completed pair 24
+completed pair 25
+completed pair 26
+completed pair 27
+{
+  "moderate": {
+    "tensor": {
+      "n": 8,
+      "arrival_count": 8,
+      "mean_abs_destination_error_m": 2.449375,
+      "max_abs_destination_error_m": 2.539,
+      "mean_progress_error_m": 2.1826312910284464,
+      "resolved": 3653,
+      "resolved_containing_truth": 3653,
+      "ticks": 3656
+    },
+    "flat": {
+      "n": 8,
+      "arrival_count": 8,
+      "mean_abs_destination_error_m": 2.449375,
+      "max_abs_destination_error_m": 2.539,
+      "mean_progress_error_m": 2.1826312910284464,
+      "resolved": 3653,
+      "resolved_containing_truth": 3653,
+      "ticks": 3656
+    },
+    "scale_matched": {
+      "n": 8,
+      "arrival_count": 8,
+      "mean_abs_destination_error_m": 2.449375,
+      "max_abs_destination_error_m": 2.539,
+      "mean_progress_error_m": 2.1826312910284464,
+      "resolved": 3653,
+      "resolved_containing_truth": 3653,
+      "ticks": 3656
+    }
+  },
+  "stress": {
+    "tensor": {
+      "n": 8,
+      "arrival_count": 8,
+      "mean_abs_destination_error_m": 2.797375,
+      "max_abs_destination_error_m": 5.247,
+      "mean_progress_error_m": 2.8522985055373473,
+      "resolved": 1440,
+      "resolved_containing_truth": 1440,
+      "ticks": 3657
+    },
+    "flat": {
+      "n": 8,
+      "arrival_count": 8,
+      "mean_abs_destination_error_m": 3.297125,
+      "max_abs_destination_error_m": 8.323,
+      "mean_progress_error_m": 3.5210741457017503,
+      "resolved": 1627,
+      "resolved_containing_truth": 1294,
+      "ticks": 3659
+    },
+    "scale_matched": {
+      "n": 8,
+      "arrival_count": 8,
+      "mean_abs_destination_error_m": 2.797375,
+      "max_abs_destination_error_m": 5.247,
+      "mean_progress_error_m": 2.8522985055373473,
+      "resolved": 1440,
+      "resolved_containing_truth": 1440,
+      "ticks": 3657
+    }
+  }
+}

@@ -6,7 +6,7 @@ authors:
   - family-names: Pulvermacher
     given-names: Destiny Rai-Ko
     orcid: "https://orcid.org/0009-0003-9431-1001"
-version: 0.8.0
+version: 0.9.0
 date-released: 2026-12-18
 repository-code: "https://github.com/RaikoPulvermacher/Plectative-RGB-Satellite-Navigation"
 license-url: "https://github.com/RaikoPulvermacher/Plectative-RGB-Satellite-Navigation/blob/main/LICENSE"
